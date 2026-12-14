@@ -2,7 +2,7 @@ import sbt.*
 
 object AppDependencies {
 
-  private lazy val hmrcBootstrapPlayVersion = "10.9.0"
+  private lazy val hmrcBootstrapPlayVersion = "10.10.0"
   private lazy val hmrcMongoPlayVersion     = "2.15.0"
 
   private val compile = Seq(
