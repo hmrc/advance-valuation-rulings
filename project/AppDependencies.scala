@@ -11,7 +11,7 @@ object AppDependencies {
     "com.beachape"            %% "enumeratum-play-json"         % "1.9.0",
     "org.typelevel"           %% "cats-core"                    % "2.13.0",
     "commons-io"               % "commons-io"                   % "2.20.0",
-    "org.apache.xmlgraphics"   % "fop"                          % "2.11",
+    "org.apache.xmlgraphics"   % "fop"                          % "2.12",
     "uk.gov.hmrc"             %% "crypto-json-play-30"          % "8.4.0",
     "uk.gov.hmrc"             %% "internal-auth-client-play-30" % "4.4.0",
     "uk.gov.hmrc.objectstore" %% "object-store-client-play-30"  % "2.6.0"
